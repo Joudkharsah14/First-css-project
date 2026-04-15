@@ -1,0 +1,23 @@
+h1{
+    color: white;
+    background-color: gray;
+    
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+h2{
+    color: white;
+    background-color: gray;
+}
+p{
+    color: white;
+    background-color: gray;
+}
+button{
+    color: white;
+    background-color: gray;
+}
